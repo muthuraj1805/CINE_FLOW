@@ -1,0 +1,33 @@
+{
+  "expo": {
+    "name": "CineFlow",
+    "slug": "cine",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/images/project logo.jpg",
+    "scheme": "cine",
+    "userInterfaceStyle": "automatic",
+    "splash": {
+      "image": "./assets/images/project logo.jpg",
+      "resizeMode": "contain",
+      "backgroundColor": "#000000"
+    },
+    "plugins": [
+      [
+        "expo-splash-screen",
+        {
+          "image": "./assets/images/project logo.jpg",
+          "imageWidth": 300,
+          "resizeMode": "contain",
+          "backgroundColor": "#000000",
+          "dark": {
+            "backgroundColor": "#000000"
+          }
+        }
+      ]
+    ],
+    "androidNavigationBar": {
+      "backgroundColor": "#000000"
+    }
+  }
+}
